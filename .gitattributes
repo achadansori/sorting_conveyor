@@ -1,0 +1,21 @@
+* text=auto eol=lf
+
+*.FCStd binary
+*.stpZ binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.gif binary
+
+# generated files: not in the language statistics, and folded in diffs
+*.obj linguist-generated
+*.mtl linguist-generated
+*.step linguist-generated
+*.stl linguist-generated
+*.dxf linguist-generated
+*.ipynb linguist-generated
+hardware/controller/build/* linguist-generated
+hardware/guard/build/* linguist-generated
+hardware/enclosure/pcb_bbox.json linguist-generated
+hardware/panel/*.svg linguist-generated
+vision/dataset/** linguist-generated

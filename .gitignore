@@ -1,0 +1,23 @@
+# colcon
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# shapes that the FreeCAD scripts pass to each other
+hardware/build/
+*.brep
+
+# the same board as in hardware/panel/openplc_panel.FCStd, 50 MB each
+hardware/enclosure/openplc_pcb.FCStd
+hardware/enclosure/openplc_assembly.FCStd
+
+# the same pictures as in vision/dataset, packed for Google Colab
+vision/*.zip
+
+# trained weights
+*.pt
+
+*.log
+__pycache__/
+.pytest_cache/
+*.FCBak
