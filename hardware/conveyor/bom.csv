@@ -1,0 +1,59 @@
+Part,Quantity,Item,Search words,Notes
+Frame,1,"Aluminium profile 4040 slot 8, 27.5 m in 55 pieces",aluminium profile 4040 slot 8,The length of every piece is in its name in FreeCAD
+Frame,58,Corner bracket 40x40 + M8 screws and T-slot nuts,corner bracket 4040,
+Frame,24,Levelling foot M12,levelling foot M12,
+Frame,1,"Perforated cable tray 100x50, 3.3 m",cable tray perforated 100x50,Carries the cables under the conveyor
+Conveyor,1,"PVC belt, black, 200 mm wide, 3 mm thick, about 5.0 m around",conveyor belt PVC 200 mm endless,Measure the length when the frame is ready
+Conveyor,2,"Steel roller D60, shaft 20 mm, face about 210 mm",conveyor drive roller D60,Usually made by a lathe shop
+Conveyor,2,Return roller D38,return roller conveyor 38 mm,
+Conveyor,4,Bearing UCF204,bearing UCF204,
+Conveyor,1,"Gearbox NMRV040 i=10, input 63B14, bore 18 mm",gearbox NMRV 040 ratio 10,The shaft of the drive roller must fit the 18 mm bore
+Conveyor,1,"Three-phase motor 0.18 kW 4 pole 63B14, 230/400 V",motor 3 phase 0.18 kW 63 B14,Delta connection (230 V) on the single-phase drive
+Conveyor,1,Encoder Autonics E40S6-1000-3-T-24,autonics E40S6-1000-3-T-24,"Totem pole 24 V; only phase A is used. Needs 2.4 m of cable, usually sold with 2 m"
+Conveyor,1,Flexible coupling 6 to 6 mm,flexible coupling 6 mm,
+Camera,1,"Hikrobot MV-CS016-10GC (1.6 MP, global shutter, GigE)",hikrobot MV-CS016-10GC,
+Camera,1,C-mount lens 8 mm MVL-HF0828M-6MPE,hikrobot MVL-HF0828M-6MPE,
+Camera,2,"Bar light 200x30 mm white 24 V, MV-LLDS-H-200-30-W",bar light machine vision 24V 200 mm,
+Sensor,2,"Photo-eye Omron E3Z-R81 (PNP, retroreflective)",omron E3Z-R81,"Must be PNP: DI5-DI7 and DI8 use 0 V as COM. Needs 2.8 m and 3.3 m of cable, usually sold with 2 m"
+Sensor,2,Reflector Omron E39-R1S,omron E39-R1S,
+Sensor,2,Bracket Omron E39-L104,omron E39-L104,
+Sensor,1,Reed switch Airtac CMSG-020,airtac CMSG-020,"Check that it fits the groove of the TCM20. Needs 3.6 m of cable, usually sold with 2 m"
+Pneumatics,1,Guided cylinder Airtac TCM20X150S,airtac TCM20x150,
+Pneumatics,1,5/2 valve Airtac 4V110-06 24 VDC,airtac 4V110-06 DC24V,
+Pneumatics,1,Filter regulator Airtac GFR200-08,airtac GFR200-08,Set to 0.5 MPa
+Pneumatics,2,Speed controller 6 mm to 1/8,speed controller SL6-01,
+Pneumatics,2,Bronze silencer 1/8,silencer pneumatic 1/8,
+Pneumatics,1,Hand slide valve 1/4 (HSV-08),hand slide valve HSV-08,Lets the air out for maintenance
+Pneumatics,1,Fittings and PU hose 6 mm and 8 mm,PU hose 6 mm; pneumatic fitting 6 mm 1/8,
+Buttons,1,"E-stop Schneider XALK178E, 2 NC",schneider XALK178E,Make sure that it has 2 NC contacts
+Buttons,1,"Push button box with 2 holes, XALD213 or similar",schneider XALD213,"START NO, STOP NC"
+Buttons,1,"Tower light 24 V red orange green + buzzer, XVGB3SM",tower light 24V buzzer 3 colours,
+Power panel,1,"Steel panel box 400x600x200, door with gasket",steel enclosure 400x600x200 IP65,
+Power panel,3,"MCB 2P: C16, C6, C10",MCB 2 pole C16; C6; C10,One of each
+Power panel,1,Power supply Mean Well NDR-120-24,mean well NDR-120-24,
+Power panel,1,Motor drive Schneider ATV12H018M2,schneider ATV12H018M2,"0.18 kW, single phase 220 V"
+Power panel,2,"Contactor LC1D09BL, 24 VDC coil",schneider LC1D09BL,Must be the BL type (2.4 W): the contacts of the safety relay switch it
+Power panel,1,Safety relay Schneider XPSBAC14AP,schneider XPSBAC14AP,
+Power panel,1,"Slim SSR for DIN rail, input 24 VDC, output 24 VDC 2 A",finder 38.81 24VDC,Switches the bar lights for STB
+Power panel,41,"DIN rail terminal 2.5 mm2 (grey, red, blue, PE)",terminal block UK2.5B,"X3 29, 24 V distribution 9, X1 3"
+Power panel,4,"Fuse terminal + 5x20 fuse: 4 A, 2 A, 1 A, spare",fuse terminal block din rail 5x20,
+Power panel,8,End clamp for DIN rail,end clamp din rail,
+Power panel,1,"DIN rail 35x7.5, 1 m",DIN rail 35 mm,
+Power panel,1,"Cable duct 25x60, 2 m",cable duct 25x60,
+Power panel,1,Brass PE bar,PE busbar,
+Power panel,5,"Cable gland M20, metal",cable gland M20 metal,"2 for the supply, motor, DI, DO"
+Power panel,3,"Cable gland M16, metal",cable gland M16 metal,"2 for the buttons, 24 V"
+Power panel,11,"Cable gland M12, metal",cable gland M12 metal,"Sensors, valve, lights, AO, K1, 2 for the LAN box"
+Cables,2,"Slim LAN cable Cat6 28 AWG, D 3.8 mm, 2 m",slim LAN cable cat6 28AWG 2 m,From the LAN box to Orange Pi and OpenPLC; there are only 5 mm behind the enclosure
+Cables,1,"Slim LAN cable Cat6 28 AWG, 5 m",slim LAN cable cat6 5 m,Camera
+Cables,1,"Shielded motor cable 4G1.5, 5 m",shielded motor cable 4x1.5,Shield to PE at both ends
+Cables,1,"Hikrobot camera I/O cable, 6 pins, 5 m",hikrobot 6 pin trigger cable 5 m,TRIG
+Cables,2,"Control cable 12x0.5 mm2, 2.5 m",control cable 12x0.5,DI and DO to the OpenPLC box
+Cables,1,"Control cable 8x0.5 mm2, 3.5 m",control cable 8x0.5,E-stop and push buttons
+Cables,2,"Flexible cable 2x0.5 mm2, 3 m",flexible cable 2x0.5,Bar lights
+Cables,1,"Flexible cable 2x0.75 mm2, 6 m",flexible cable 2x0.75,Valve 3.5 m and relay K1 2.5 m
+Cables,1,"Flexible cable 2x1.5 mm2, 2.5 m",flexible cable 2x1.5,24 V to the OpenPLC box
+Cables,1,"Shielded cable 2x0.5 mm2, 2.5 m",shielded cable 2x0.5,AO1
+Cables,1,"Flexible cable 3x1.5 mm2, 2 m",flexible mains cable 3x1.5,220 VAC supply to the power panel
+Bins,2,"Plastic box 400x300x180, red and green",plastic container 40x30,"NG red, OK green"
+Other,2,Junction box 130x90x75 on the floor,junction box 130x90,220 VAC and LAN
