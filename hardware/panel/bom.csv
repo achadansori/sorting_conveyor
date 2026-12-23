@@ -1,0 +1,37 @@
+Part,Quantity,Item,Search words,Notes
+Box,1,"Steel panel box 300x400x200, door with gasket",steel enclosure 300x400x200 IP65,Choose one that states IP65; measure the real box before cutting the plate
+Box,1,Aluminium plate 250x350x3 mm,aluminium plate 3 mm laser cut,Replaces the steel plate of the box; matt black paint except at the contact spots
+Box,1,"Square aluminium bar 25x25, cut to 15 mm",aluminium square bar 25x25,M4 thread in the centre
+Box,2,Aluminium bar 20x12x130 mm,aluminium flat bar 20x12,2 M4 threads per bar; thickness = gap between plate and rear wall minus 3 mm
+Box,1,"Thermal pad 1.5 mm 25x25, 3 W/mK or better",thermal pad 1.5 mm,Chip to block
+Box,2,"Thermal pad 3 mm 20x130, 3 W/mK",thermal pad 3 mm,Bars to the rear wall
+Box,1,Thermal paste,thermal paste,Block and bars to the plate
+Box,1,"DIN rail 35 mm, 246 mm long",DIN rail 35 mm,
+Box,1,MCB 2P 6A,MCB 2 pole 6 A,
+Box,5,"Cable gland M20, metal",cable gland M20 metal,"24 V, DI, DO, AI/AO, camera I/O"
+Box,2,"Cable gland M16, metal",cable gland M16 metal,"RS485/CAN, relay"
+Box,3,"RJ45 panel coupler IP65/IP67, 24 mm hole",RJ45 waterproof panel mount,Match the hole to the connector you buy
+Box,1,"USB 3 panel coupler IP65/IP67, 24 mm hole",USB 3.0 waterproof panel mount,
+Box,1,Membrane vent plug M12,vent plug M12 waterproof,Prevents condensation
+Box,1,Brass bolt M6 + PE wire 4 mm2,brass bolt M6,Also a PE wire to the door and to the plate
+Orange Pi,1,Orange Pi 5 Plus,orange pi 5 plus,
+Orange Pi,1,NVMe SSD 2280 or eMMC module,nvme ssd 2280,Do not boot from microSD
+Orange Pi,1,"RTC battery, 2 pins 1.25 mm",RTC battery 1.25 mm 2 pin,Keeps the clock right without internet
+Orange Pi,1,"USB-C male cable 5 A with open end, 30 cm",USB-C male 5A open end cable,To J2 of the OpenPLC board
+Orange Pi,3,LAN cable Cat6 0.5 m,patch cord cat6 0.5 m,"2 from the Orange Pi, 1 from the OpenPLC board"
+Orange Pi,1,Ribbon cable 40 pins to IDC 10 pins,IDC ribbon cable 40 pin,"Only 5 wires are used, see README"
+Protection,1,F1 T6.3A; F2 T5A; F3 T4A 5x20 + 3 PCB holders BLX-A with cover,fuse 5x20 slow blow; fuse holder BLX-A,Pin spacing of the holders 22.3 mm
+Protection,3,Varistor 14D470K,varistor 14D470K,
+Protection,1,"Gas discharge tube 90 V, 2 pins",gas discharge tube 90V,
+Protection,1,TVS 5KP30A (unidirectional),5KP30A TVS,
+Protection,1,Dual diode MBR20100CT,MBR20100CT,
+Protection,1,Diode SB560,SB560,
+Protection,1,Electrolytic capacitor 470uF 63V,electrolytic capacitor 470uF 63V,
+Protection,12,Supercapacitor 25F 2.7V 16x25/28 mm,supercapacitor 2.7V 25F,All of the same brand and batch
+Protection,1,"PCB of the protection board 100x100 mm, 2 layers, 1.6 mm",PCB manufacturing 2 layers,See ../guard
+Protection,12,SMD resistor 1206 1k 1/4W,SMD resistor 1206 1k,"Balances the cells, on the solder side"
+Protection,1,Resistor 1k 1W,resistor 1k 1W,PF signal
+Protection,1,Cement resistor 33 ohm 20W,cement resistor 33 ohm 20 W,Charges and drains the supercaps
+Protection,1,Toggle switch SPDT MTS-102,toggle switch MTS-102,
+Protection,4,"Pluggable terminal 5.08 mm: 2x 3 pins, 2x 2 pins",pluggable terminal 5.08,
+Screws,,M3x40 8; M3x20 4; M3x10 countersunk 2; M3x6 4; M3 nut 10; brass spacer M3x10 with inner thread 4; M4x8 countersunk 5; M4x10 3; M5 PE 1,M3 screws stainless,M3x40: 4 for the Orange Pi cover + 4 for the protection cover
