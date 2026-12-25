@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>openplc_gazebo</name>
+  <version>0.1.0</version>
+  <description>Gazebo Harmonic simulation of the OK / NG sorting conveyor for the OpenPLC Vision Controller.</description>
+  <maintainer email="94736530+achadansori@users.noreply.github.com">Muhammad Achad Ansori</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>gz_msgs_vendor</exec_depend>
+  <exec_depend>gz_sim_vendor</exec_depend>
+  <exec_depend>gz_tools_vendor</exec_depend>
+  <exec_depend>gz_transport_vendor</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>openplc_control</exec_depend>
+  <exec_depend>openplc_msgs</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>ros_gz_interfaces</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>
