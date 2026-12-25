@@ -1,0 +1,6 @@
+# made by vision/make_dataset.py
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: screw
